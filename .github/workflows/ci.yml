@@ -85,6 +85,18 @@ jobs:
           done
       - name: Re-running is safe
         run: bash install.sh --local
+      - name: This repo's marketplace validates
+        run: claude plugin validate .
+      - name: Its plugins install from this repo's marketplace too
+        run: |
+          claude plugin marketplace add ./
+          for p in clipy-record record watch; do
+            claude plugin install "$p@claude-code-screen-recorder"
+          done
+          claude plugin list | tee plugins.txt
+          for p in clipy-record record watch; do
+            grep -A3 "> $p@claude-code-screen-recorder" plugins.txt | grep -q enabled || { echo "::error::$p@claude-code-screen-recorder is not enabled"; exit 1; }
+          done
 
   links:
     name: Check links

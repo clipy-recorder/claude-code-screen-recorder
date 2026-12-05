@@ -99,6 +99,18 @@ This installs the three plugins and skips the sign-in. Record with
 <details>
 <summary><b>Prefer to do it by hand inside Claude Code?</b></summary>
 
+This repo is a Claude Code plugin marketplace, so you can add it directly:
+
+```text
+/plugin marketplace add clipy-recorder/claude-code-screen-recorder
+/plugin install clipy-record@claude-code-screen-recorder
+/plugin install record@claude-code-screen-recorder
+/plugin install watch@claude-code-screen-recorder
+```
+
+Each entry points at the plugin's folder in the [Clipy repo](https://github.com/clipy-recorder/clipy/tree/main/plugins),
+so you get exactly the same plugins as from Clipy's own marketplace, which the installers use:
+
 ```text
 /plugin marketplace add clipy-recorder/clipy
 /plugin install clipy-record@clipy
@@ -106,8 +118,8 @@ This installs the three plugins and skips the sign-in. Record with
 /plugin install watch@clipy
 ```
 
-Or the same from your shell: `claude plugin marketplace add clipy-recorder/clipy`, then
-`claude plugin install clipy-record@clipy` and so on.
+Pick one of the two marketplaces; installing from both gives you every command twice. The same commands
+work from your shell as `claude plugin marketplace add ...` and `claude plugin install ...`.
 
 </details>
 
