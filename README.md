@@ -345,6 +345,10 @@ The same recorder works with other coding agents:
 npx @clipy/cli@latest setup codex      # or: cursor, windsurf, opencode
 ```
 
+Just want Claude to watch YouTube, Loom or video files? The sibling repo
+[claude-watch-video](https://github.com/clipy-recorder/claude-watch-video) installs `/watch` on its own, with no
+account, for Claude Code, Codex, Cursor, Windsurf and OpenCode.
+
 Gemini CLI has its own `/watch` extension:
 [plugins/gemini-watch](https://github.com/clipy-recorder/clipy/tree/main/plugins/gemini-watch). Any agent
 that reads files can read a `recording.arec`.
