@@ -183,8 +183,8 @@ The first time, Clipy asks whether AI agents may start recordings. Allow it once
  recording.arec  ──────────────►   Claude Code reads it and gets to work
 ```
 
-Every recording becomes an [AREC](https://arecformat.org) file next to the video: plain Markdown with the
-timestamped transcript, the key moments and links to a screenshot of each. Claude reads that file and opens
+Every recording becomes an [AREC](https://arecformat.org) file next to the video. In effect it turns video into
+Markdown: the timestamped transcript, the key moments and links to a screenshot of each. Claude reads that file and opens
 the screenshots it needs. It does not have to watch the whole video, so it is fast and cheap on tokens.
 
 <img src="assets/bug-recording.png" alt="Clipy recording a checkout bug in Chrome, with the camera bubble and drawing tools">
@@ -260,11 +260,18 @@ direction: **you** showing Claude something.
 ## FAQ
 
 **Can Claude Code see my screen?**
-Not on its own. With this setup it can: you record your screen with Clipy and Claude reads the recording's
-transcript, key moments and screenshots.
+Claude's computer use lets Claude take screenshots and drive your computer itself. This is the other
+direction: *you* show Claude something, at your pace, and talk it through. You record your screen with Clipy,
+and Claude reads the recording's transcript, key moments and screenshots.
 
-**Can Claude Code watch a video?**
-Yes, with `/watch`: a YouTube link, a Loom link or a local video file. Answers cite timestamps.
+**How do I show Claude Code a bug?**
+Press **● Record with Clipy** (or type `/record fix the bug I'm about to show you`), reproduce the bug while
+you say what you expected, and press **Stop and send**. Claude gets the steps you clicked, what you said at
+each one and a screenshot of each moment, so you don't have to write reproduction steps.
+
+**Can Claude watch videos?**
+Yes, with `/watch`: a YouTube link, a Loom link or a local video file. Claude Code turns it into a transcript
+with key moments and answers with the timestamps that back each claim.
 
 **Does Claude see the actual video?**
 It reads the AREC file: the transcript, the timestamped key moments and the screenshots. The video stays on
