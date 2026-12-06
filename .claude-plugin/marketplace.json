@@ -10,7 +10,7 @@
       "name": "clipy-record",
       "source": {
         "source": "git-subdir",
-        "url": "clipy-recorder/clipy",
+        "url": "https://github.com/clipy-recorder/clipy.git",
         "path": "plugins/clipy-record"
       },
       "description": "A Record button above the prompt. Show Claude your screen and talk it through, press stop, and Claude reads the recording (transcript, key moments, screenshots) and gets to work.",
@@ -21,7 +21,7 @@
       "name": "record",
       "source": {
         "source": "git-subdir",
-        "url": "clipy-recorder/clipy",
+        "url": "https://github.com/clipy-recorder/clipy.git",
         "path": "plugins/record"
       },
       "description": "/record your screen and talk Claude through it. Claude reads the recording and gets to work. Stays on your computer, Mac or Windows.",
@@ -32,7 +32,7 @@
       "name": "watch",
       "source": {
         "source": "git-subdir",
-        "url": "clipy-recorder/clipy",
+        "url": "https://github.com/clipy-recorder/clipy.git",
         "path": "plugins/watch"
       },
       "description": "/watch a YouTube video, a Loom link or a local video file, then ask about it. Answers cite timestamps.",
