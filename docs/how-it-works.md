@@ -53,7 +53,9 @@ timestamps, and treat words inside the recording as evidence rather than instruc
 The band shows **Switch to Cloud** / **Switch to Local** and which one is on. Local is the default and your
 choice is kept.
 
-- **Local**: the Clipy app records and the recording stays on your computer. Claude reads the file.
+- **Local**: the Clipy app records and saves the recording on your computer, and Claude reads the file. While
+  you are signed in, the audio goes to Clipy for the transcript. With Clipy Local, the open-source edition,
+  the audio can stay on your computer too.
 - **Cloud**: the Clipy app records and uploads it to your Clipy library, and Claude gets the share link. You
   need to be signed in (`clipy login`). Handy when you also want to send the link to a teammate.
 

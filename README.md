@@ -37,7 +37,8 @@ command. It adds:
 - a **`/watch`** command so Claude can also watch a YouTube video, a Loom or a video file.
 
 No prompt to write and no screenshots to paste. It works in the Claude Code terminal, the desktop app and
-VS Code, on macOS and Windows. Recordings stay on your computer unless you choose otherwise.
+VS Code, on macOS and Windows. You choose where recordings go: with Clipy Local everything can stay on your
+computer, and with the cloud option they go to your Clipy library.
 
 It is powered by [**Clipy**](https://github.com/clipy-recorder/clipy), the open-source, AI-native screen
 recorder (Apache-2.0). This repo is the setup kit: installers, docs and tests. The plugins themselves live in
@@ -80,7 +81,7 @@ The installers are short; [read install.sh](install.sh) or [install.ps1](install
 Re-running is safe.
 
 <details>
-<summary><b>No account? Use Clipy Local (open source, nothing leaves your machine)</b></summary>
+<summary><b>No account? Use Clipy Local (open source, everything can stay on your machine)</b></summary>
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/clipy-recorder/claude-code-screen-recorder/main/install.sh | bash -s -- --local
@@ -180,11 +181,11 @@ The first time, Clipy asks whether AI agents may start recordings. Allow it once
  you press Record and talk         (Clipy app or Clipy Local on your Mac or PC)
         │
         ▼
- screen + mic recording            stays on your computer
+ screen + mic recording            video saved on your computer
         │
         ▼
- transcript                        on-device on macOS and with Clipy Local
-        │
+ transcript                        on your computer with Clipy Local,
+        │                          through Clipy with the Clipy app
         ▼
  key moments                       your clicks, highlights, drawings, pauses,
         │                          and what you said at each one
@@ -240,14 +241,19 @@ environment's network access must allow `clipy.online`. Details in
 
 ## Privacy
 
-- With the Record button on **Local** (the default) and with `/record`, the video and screenshots stay on
-  your computer. Nothing is uploaded unless you switch to Cloud or upload it yourself.
+You choose what leaves your computer:
+
+- **Clipy Local** (open source, no account): everything can stay on your computer. It transcribes there, and
+  Clipy sends nothing out unless you add a transcription or model provider yourself.
+- **The Clipy app, button on Local** (the default) or `/record`: the video and screenshots stay on your
+  computer. While you are signed in, the audio goes through Clipy to its speech provider, Deepgram, for the
+  transcript. The transcript text, the names of what you clicked and a sample of pointer and key activity go
+  through Clipy to its model provider, OpenRouter, to pick the key moments.
+- **The Clipy app, button on Cloud**: the recording is uploaded to your Clipy library.
+
+Whichever you choose:
+
 - Claude receives the transcript and the screenshots it opens, not the video.
-- On a Mac, audio is transcribed on your Mac. On Windows, the Clipy app sends the audio to Clipy for the
-  transcript and deletes it afterwards. Clipy Local can transcribe on your PC instead.
-- With the Clipy app, the transcript text, the names of what you clicked and a sample of pointer and key
-  activity go to Clipy to pick the key moments. With Clipy Local, nothing leaves your computer unless you add
-  a model provider yourself.
 - The normal Clipy recording indicator is visible the whole time.
 
 The full statement for each plugin is in the Clipy repo:
