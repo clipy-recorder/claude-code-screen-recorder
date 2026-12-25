@@ -313,6 +313,13 @@ Yes, the recorder does. See [Other agents](#other-agents).
 **I already have a `/record` or `/watch` command from another plugin.**
 Use the full names: `/record:record` and `/watch:watch`.
 
+## Learn more
+
+- [Clipy for Claude Code](https://clipy.online/for/claude-code): what Claude gets from a recording, with examples.
+- [Can Claude see your screen?](https://clipy.online/learn/can-claude-see-your-screen) The ways that work, side by
+  side.
+- [Clipy for AI agents](https://clipy.online/for-agents): the same recording in Codex, Cursor and ChatGPT.
+
 ## Troubleshooting
 
 Start with:
